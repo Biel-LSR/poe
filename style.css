@@ -1,0 +1,204 @@
+:root {
+            --primary: #000000;
+            --secondary: #ff0000;
+            --text: #ffffff;
+            --bg: #0a0a0a;
+            --card-bg: rgba(20, 20, 20, 0.8);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            margin-top: -70px;    
+            margin-bottom: -50px;        
+        }
+
+        a{
+            text-decoration: none;
+            color: var(--secondary);
+            border-style: inset;
+            background-color: var(--primary);
+            border-radius: 5px;
+            margin: 3px;
+            padding: 3px;
+
+        }
+
+        a:hover {
+            color: #44d7ff;
+            
+        }
+
+
+
+        #particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 0 40px;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            margin-bottom: 15px;
+            text-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+            font-weight: 900;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            color: #ccc;
+            max-width: 600px;
+            margin: 0 auto;
+            letter-spacing: 1px;
+        }
+
+        .videos-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin: 50px 0;
+        }
+
+        .video-card {
+            background-color: var(--card-bg);
+            border: 2px solid var(--secondary);
+            border-radius: 12px;
+            padding: 25px;
+            width: 100%;
+            max-width: 550px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .video-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.4);
+            border-color: #ff3333;
+        }
+
+        .video-card h2 {
+            color: var(--secondary);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 1px solid rgba(255, 0, 0, 0.3);
+            padding-bottom: 10px;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* Proporção 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            background: #000;
+            border: 1px solid rgba(255, 0, 0, 0.2);
+        }
+
+        .video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .video-card p {
+            color: #ddd;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .play-hint {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: var(--secondary);
+            font-size: 3rem;
+            opacity: 0.7;
+            pointer-events: none;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.8);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 0, 0, 0.1);
+            margin-top: 40px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2rem;
+                letter-spacing: 4px;
+            }
+            
+            header p {
+                font-size: 1.1rem;
+            }
+
+            .videos-container {
+                gap: 30px;
+            }
+
+            .video-card {
+                max-width: 100%;
+                padding: 20px;
+            }
+
+            .video-card h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .play-hint {
+                font-size: 2rem;
+            }
+        }
