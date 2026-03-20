@@ -5,7 +5,6 @@ Bem-vindo ao Path of Exile - Build Showcase! Este projeto apresenta minhas habil
 Esta é uma página para portfólio pessoal desenvolvida para showcase de trabalhos e competências. O objetivo é fornecer uma visão clara e moderna sobre meus projetos e gostos, facilitando o contato com recrutadores e clientes.
 
  ### 🎯 Funcionalidades
-Carrossel dinâmico com temporizador para troca de cards
 Design Responsivo: Layout adaptável para dispositivos móveis, tablets e desktops.
 
 ### 💻 Tecnologias Utilizadas
