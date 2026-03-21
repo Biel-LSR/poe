@@ -11,6 +11,8 @@ Design Responsivo: Layout adaptável para dispositivos móveis, tablets e deskto
 Frontend: HTML5, CSS3, JavaScript (ES6+)
 Estilização: CSS3
 Ferramentas: Git, GitHub, Netlify
-Hospedagem: Netlify.app
+Hospedagem: Cloudflare
 
 Este projeto está configurado para deploy automático na GitHub Pages. A cada push para a branch main, o site é automaticamente atualizado.
+
+## Link: https://billowing-sound-b41c.gsribe123.workers.dev/
